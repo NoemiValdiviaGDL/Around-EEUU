@@ -3,61 +3,176 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="author" content="Noemi Valdivia" />
-    <meta name="description" content="De patria a patria" />
+    <meta name="author" content="Noemi Baldivia" />
+    <meta name="description" content="Around the World" />
     <meta
       name="keywords"
-      content="kentucky,burundi,gales, ucrania fotografías"
+      content="valle yosemite, lago louise,montañas calvas, latemar"
     />
     <link rel="stylesheet" href="./pages/index.css" />
     <link rel="icon" href="favicon.png" />
-    <title>De patria a patria</title>
+    <title>Around the World</title>
   </head>
   <body>
     <div class="page">
-      <div class="header">
+      <header class="header">
         <img
-          src="images/header logo.png"
-          alt="tripleten logo"
-          class="header__logo"
+          src="images/Vector.png"
+          alt="around the U.S"
+          class="header__title"
         />
-        <h1 class="header__title">De patria a <br />patria</h1>
-        <h2 class="header__subtitle">
-          Un viaje épico de Kentucky a Burundi pasando por <br />Gales y Ucrania
-        </h2>
+      </header>
+      <section class="profile">
         <img
-          src="images\paisaje.png"
-          alt="paisaje playa"
-          class="header__image"
+          src="images/image.jpg"
+          alt="perfil person"
+          class="profile__avatar"
         />
-      </div>
-      <main class="main">
-        <h2 class="main__title">
-          Conoce un poco mejor los <br />lugares de los que proceden <br />
-          tus colegas en línea
-        </h2>
-        <p class="main__text">
-          Todo ser humano es un artista, un ser de la libertad, llamado a
-          participar en la transformación y reforma de las condiciones, el
-          pensamiento y las estructuras que conforman e influyen en nuestras
-          vidas.
-        </p>
-        <p class="main__text_author">— Joseph Beuys</p>
-        <p class="main__description">
-          La ciudad de TripleTen ha reunido a profesionales de diferentes
-          rincones del mundo. Hoy, la Galería de Arte TripleTen se enorgullece
-          de presentar historias y fotografías de algunas de las personas que
-          dedican su tiempo y esfuerzo a hacer que los futuros profesionales de
-          la tecnología de esta ciudad se sientan como en casa. Cada uno de
-          nosotros tiene una historia única sobre el lugar del que procede. No
-          dudes en añadir a nuestra colección tu propia historia y una obra de
-          arte visual dedicada a tu ciudad natal. No importa de dónde seas, nos
-          alegra que seas nuestro vecino.
-        </p>
-      </main>
+        <div class="profile__info">
+          <h1 class="profile__name">Jacques Cousteau</h1>
+          <img
+            src="images/Edit Button.png"
+            alt="edit perfil"
+            class="profile__button-edit"
+          />
+          <h2 class="profile__about">Explorador</h2>
+        </div>
+        <img
+          src="images/Add Button.png"
+          alt="boton de agreagar"
+          class="profile__button-add"
+        />
+      </section>
+      <section class="pictures"></section>
+
       <footer class="footer">
-        <p class="footer__copyright">© Noemi Baldivia</p>
+        <h2 class="footer__copyright">© 2024 Around The U.S.</h2>
       </footer>
+
+      <div class="popup popup--edit-profile">
+        <div class="popup__container">
+          <button class="popup__button-close">
+            <img
+              src="images/Close Icon.png"
+              alt="close button"
+              class="popup__close-image"
+            />
+          </button>
+          <p class="popup__title">Editar perfil</p>
+          <div class="popup__form-container">
+            <form class="popup__form">
+              <input
+                type="text"
+                name="name"
+                placeholder="Nombre"
+                class="popup__form-name popup__input"
+                id="name"
+                required
+                minlength="2"
+                maxlength="40"
+              />
+              <span id="name-error" class=""></span>
+
+              <input
+                type="text"
+                name="about"
+                placeholder="Acerca de mí"
+                class="popup__form-acerca popup__input"
+                id="about"
+                required
+                minlength="2"
+                maxlength="400"
+              />
+              <span id="about-error" class=""></span>
+              <button type="submit" disabled class="popup__button">
+                Guardar
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+
+      <div class="popup popup--add-pictures">
+        <div class="popup__container">
+          <button class="popup__button-close">
+            <img src="images/Close Icon.png" alt="close button" />
+          </button>
+          <p class="popup__title">Nuevo lugar</p>
+          <div class="popup__form-container">
+            <form class="popup__form">
+              <input
+                type="text"
+                name="title"
+                placeholder="Título"
+                class="popup__form-title popup__input"
+                id="title"
+                required
+                minlength="2"
+                maxlength="30"
+              />
+              <span id="title-error" class=""></span>
+              <input
+                type="url"
+                name="link"
+                placeholder="Enlace a la imagen"
+                class="popup__form-link popup__input"
+                id="link"
+                required
+              />
+              <span id="link-error" class=""></span>
+              <button
+                type="submit"
+                disabled
+                class="popup__button-save popup__button"
+              >
+                Crear
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
     </div>
+
+    <template id="pictures__template">
+      <div class="pictures__card">
+        <img
+          src="images/yosemite.png"
+          alt="paisaje yosemite"
+          class="pictures__card-item"
+        />
+        <div class="pictures__card-info">
+          <h2 class="pictures__card-name">Valle de Yosemite</h2>
+          <img
+            src="images/me_gusta.svg"
+            alt="like button"
+            class="pictures__card-like"
+          />
+          <img
+            src="images/delete_icon.svg"
+            alt="close button"
+            class="pictures__card-delete_image"
+          />
+        </div>
+      </div>
+    </template>
+
+    <div class="popup popup--image">
+      <div class="popup-picture__container">
+        <button class="popup-picture__button-close popup__button-close">
+          <img
+            src="images/Close Icon.png"
+            alt="close button"
+            class="popup-picture__button-close_img"
+          />
+        </button>
+        <img
+          src="images/yosemite.png"
+          alt="paisaje"
+          class="popup-picture__image"
+        />
+        <p class="popup-picture__caption"></p>
+      </div>
+    </div>
+    <script type="module" src="pages/index.js"></script>
   </body>
 </html>

@@ -1,0 +1,127 @@
+.profile {
+  display: flex;
+  box-sizing: border-box;
+  align-items: center;
+  max-width: 880px;
+  width: 100%;
+  max-height: 120px;
+  margin-top: 40px;
+}
+
+.profile__avatar {
+  max-height: 120px;
+  max-width: 120px;
+  width: 100%;
+  border-radius: 50% 50%;
+  margin-right: 30px;
+}
+.profile__info {
+  position: relative;
+  display: flex;
+  box-sizing: border-box;
+  flex-direction: row;
+  flex-wrap: wrap;
+  max-width: 415px;
+  width: 100%;
+  max-height: 77px;
+  color: white;
+}
+
+.profile__name {
+  font-size: 42px;
+  line-height: 1.1;
+  max-width: 373px;
+  width: 100%;
+  max-height: 39px;
+  margin-top: 0;
+  margin-bottom: 0;
+  font-family: "Inter", sans-serif;
+  font-weight: 500;
+}
+.profile__button-edit {
+  position: absolute;
+  right: 0px;
+  top: 15px;
+  max-width: 24px;
+  width: 100%;
+  max-height: 24px;
+}
+.profile__button-edit:hover {
+  opacity: 0.6;
+}
+
+.profile__about {
+  font-family: "Inter", sans-serif;
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 22px;
+  color: #ffffff;
+  justify-self: center;
+}
+.profile__button-add {
+  max-width: 150px;
+  width: 100%;
+  max-height: 50px;
+  margin-right: 0;
+  margin-left: 165px;
+}
+.profile__button-add:hover {
+  opacity: 0.6;
+}
+
+@media (max-width: 900px) {
+  .profile {
+    flex-direction: column;
+    max-height: 286px;
+    align-content: center;
+  }
+  .profile__avatar {
+    margin-bottom: 30px;
+    margin-left: 0;
+    margin-right: 0;
+  }
+  .profile__ocupation {
+    margin-top: 14px;
+  }
+  .profile__button-add {
+    margin-top: 36px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+}
+@media (max-width: 600px) {
+  .profile {
+    max-width: 282px;
+    width: 100%;
+  }
+  .profile__info {
+    max-width: 224px;
+  }
+  .profile__avatar {
+    max-width: 120px;
+    width: 100%;
+    max-height: 120px;
+  }
+  .profile__name {
+    font-size: 22px;
+    text-align: center;
+    margin-left: auto;
+    margin-right: auto;
+  }
+  .profile__ocupation {
+    font-size: 14px;
+    margin-bottom: 0;
+    margin-left: auto;
+    margin-right: auto;
+  }
+  .profile__button-edit {
+    position: absolute;
+    top: 0px;
+    right: -10px;
+    width: 18px;
+    min-height: 18px;
+  }
+  .profile__button-add {
+    margin-bottom: 36px;
+  }
+}

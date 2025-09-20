@@ -1,0 +1,68 @@
+.popup--image {
+  display: none;
+  justify-content: center;
+  align-items: center;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.5);
+}
+.popup_opened {
+  display: flex;
+}
+.popup-picture__container {
+  position: relative;
+  width: fit-content;
+  height: fit-content;
+}
+
+.popup-picture__button-close_img {
+  height: 30px;
+  height: 30px;
+  position: absolute;
+  top: -25px;
+  right: -25px;
+}
+
+.popup-picture__button-close {
+  height: 30px;
+  height: 30px;
+  position: absolute;
+  top: -10px;
+  right: -10px;
+}
+
+.popup-picture__image {
+  max-width: 70vw;
+  max-height: 75vh;
+  object-fit: cover;
+}
+.popup-picture__caption {
+  font-family: "Inter";
+  font-style: normal;
+  font-weight: 400;
+  font-size: 12px;
+  line-height: 15px;
+  margin-top: 10px;
+  color: rgba(255, 255, 255, 0.5);
+}
+
+@media (max-width: 600px) {
+  .popup-picture__button-close_img {
+    height: 30px;
+    height: 30px;
+    position: absolute;
+    top: -23px;
+    right: -23px;
+  }
+
+  .popup-picture__button-close {
+    height: 30px;
+    height: 30px;
+    position: absolute;
+    top: -10px;
+    right: -10px;
+  }
+}

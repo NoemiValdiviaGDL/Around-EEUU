@@ -1,6 +1,11 @@
-@import url(../blocks/body.css);
+@import url(../vendor/fonts.css);
 @import url(../blocks/footer.css);
 @import url(../blocks/header.css);
-@import url(../blocks/main.css);
+@import url(../blocks/pictures.css);
+@import url(../blocks/profile.css);
 @import url(../blocks/page.css);
-@import url(../vendor/fonts/);
+@import url(../blocks/body.css);
+@import url(../blocks/popup_usuario.css);
+@import url(../blocks/popup_image.css);
+@import url(../blocks/popup_fullImage.css);
+@import url(../blocks/inputs_validation.css);
