@@ -1,10 +1,12 @@
 export default class Section {
-  constructor({ data, rendered }, containerSelector) {
+  constructor({ data, renderer }, containerSelector) {
     this._renderedItems = data;
-    this._rendered = rendered;
+    this._renderer = renderer;
     this._container = document.querySelector(containerSelector);
   }
-
+  setItems(items) {
+    this._renderedItems = items;
+  }
   addItem(element) {
     this._container.prepend(element);
   }
@@ -14,7 +16,8 @@ export default class Section {
   renderItems() {
     this.clear();
     this._renderedItems.forEach((item) => {
-      this._rendered(item);
+      const element = this._renderer(item);
+      this.addItem(element);
     });
   }
 }

@@ -1,6 +1,6 @@
 export default class Popup {
   constructor(popupSelector) {
-    this.popupElement = document.querySelector(popupSelector);
+    this._popupElement = document.querySelector(popupSelector);
     this._handleEscClose = (evt) => {
       if (evt.key === "Escape") {
         this.close();
@@ -9,23 +9,25 @@ export default class Popup {
   }
 
   open() {
-    this.popupElement.classList.add("popup_opened");
+    this._popupElement.classList.add("popup_opened");
     document.addEventListener("keydown", this._handleEscClose);
   }
 
   close() {
-    this.popupElement.classList.remove("popup_opened");
+    this._popupElement.classList.remove("popup_opened");
     document.removeEventListener("keydown", this._handleEscClose);
   }
 
   setEventListeners() {
-    const closeButton = this.popupElement.querySelector(".popup__button-close");
+    const closeButton = this._popupElement.querySelector(
+      ".popup__button-close"
+    );
     if (closeButton) {
       closeButton.addEventListener("click", () => this.close());
     }
 
-    this.popupElement.addEventListener("click", (evt) => {
-      if (evt.target === this.popupElement) {
+    this._popupElement.addEventListener("click", (evt) => {
+      if (evt.target === this._popupElement) {
         this.close();
       }
     });

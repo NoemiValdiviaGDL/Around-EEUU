@@ -10,8 +10,8 @@
       content="valle yosemite, lago louise,montañas calvas, latemar"
     />
     <link rel="stylesheet" href="./pages/index.css" />
-    <link rel="icon" href="favicon.png" />
-    <title>Around the World</title>
+    <link rel="icon" href="./images/favicon_world.png" />
+    <title>Around The U.S.</title>
   </head>
   <body>
     <div class="page">
@@ -23,19 +23,24 @@
         />
       </header>
       <section class="profile">
-        <img
-          src="images/image.jpg"
-          alt="perfil person"
-          class="profile__avatar"
-        />
+        <div class="profile__avatar-container">
+          <img src="" alt="perfil person" class="profile__avatar" />
+
+          <img
+            alt="edit perfil"
+            src="images/edit_avatar.png"
+            class="profile__button-edit-avatar"
+          />
+        </div>
+
         <div class="profile__info">
-          <h1 class="profile__name">Jacques Cousteau</h1>
+          <h1 class="profile__name"></h1>
           <img
             src="images/Edit Button.png"
             alt="edit perfil"
             class="profile__button-edit"
           />
-          <h2 class="profile__about">Explorador</h2>
+          <h2 class="profile__about"></h2>
         </div>
         <img
           src="images/Add Button.png"
@@ -135,13 +140,9 @@
 
     <template id="pictures__template">
       <div class="pictures__card">
-        <img
-          src="images/yosemite.png"
-          alt="paisaje yosemite"
-          class="pictures__card-item"
-        />
+        <img src="" alt="paisaje" class="pictures__card-item" />
         <div class="pictures__card-info">
-          <h2 class="pictures__card-name">Valle de Yosemite</h2>
+          <h2 class="pictures__card-name"></h2>
           <img
             src="images/me_gusta.svg"
             alt="like button"
@@ -171,6 +172,54 @@
           class="popup-picture__image"
         />
         <p class="popup-picture__caption"></p>
+      </div>
+    </div>
+    <div class="popup popup--alert">
+      <div class="popup__container popup__container--alert">
+        <button class="popup__button-close">
+          <img
+            src="images/Close Icon.png"
+            alt="close button"
+            class="popup__close-image"
+          />
+        </button>
+        <p class="popup__title--alert">¿Estás seguro/a?</p>
+
+        <button
+          type="submit"
+          disabled
+          class="popup__button popup__button--alert"
+        >
+          Sí
+        </button>
+      </div>
+    </div>
+    <div class="popup popup--edit-avatar">
+      <div class="popup__container">
+        <button class="popup__button-close">
+          <img
+            src="images/Close Icon.png"
+            alt="close button"
+            class="popup__close-image"
+          />
+        </button>
+        <p class="popup__title">Cambiar foto de perfil</p>
+        <div class="popup__form-container">
+          <form class="popup__form">
+            <input
+              type="url"
+              name="link"
+              placeholder="link image"
+              class="popup__form-link popup__input"
+              id="link"
+              required
+            />
+            <span id="link-error" class=""></span>
+            <button type="submit" disabled class="popup__button">
+              Guardar
+            </button>
+          </form>
+        </div>
       </div>
     </div>
     <script type="module" src="pages/index.js"></script>

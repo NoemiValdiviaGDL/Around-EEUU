@@ -28,7 +28,6 @@
   object-fit: cover;
 }
 .pictures__card-like {
-  cursor: pointer;
   margin-right: 0;
 }
 .pictures__card-like:hover {
@@ -36,8 +35,7 @@
 }
 
 .pictures__card-like.liked {
-  background: url("images/like__black.svg");
-  background-size: contain;
+  background: url("/images/like__black.svg") no-repeat center;
 }
 .pictures__card-delete_image {
   width: 18px;

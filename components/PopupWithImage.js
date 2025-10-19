@@ -1,12 +1,12 @@
-import Popup from "./Popup.js";
+import Popup from "../components/Popup.js";
 
 export default class PopupWithImage extends Popup {
   constructor(popupSelector) {
     super(popupSelector);
-    this._imageElement = this.popupElement.querySelector(
+    this._imageElement = this._popupElement.querySelector(
       ".popup-picture__image"
     );
-    this._captionElement = this.popupElement.querySelector(
+    this._captionElement = this._popupElement.querySelector(
       ".popup-picture__caption"
     );
   }
